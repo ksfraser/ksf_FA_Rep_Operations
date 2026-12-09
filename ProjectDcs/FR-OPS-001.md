@@ -78,3 +78,8 @@ Tax report using cash basis accounting.
 
 ### Output
 PDF/Excel tax details report with optional summary view.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Rep_Operations/ProjectDcs/UC-OPS-001.md`
+**Tests:** `ksf_FA_Rep_Operations/ProjectDcs/UAT-OPS-001.md`, `ksf_FA_Rep_Operations/ProjectDcs/UAT-OPS-002.md`, `ksf_FA_Rep_Operations/ProjectDcs/UAT-OPS-003.md`, `ksf_FA_Rep_Operations/ProjectDcs/UAT-OPS-004.md`, `ksf_FA_Rep_Operations/ProjectDcs/UAT-OPS-005.md`
